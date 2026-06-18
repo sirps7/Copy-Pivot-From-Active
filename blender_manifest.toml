@@ -6,7 +6,7 @@ name = "Copy Pivot From Active"
 tagline = "Copy pivot offset from active mesh to other selected meshes"
 maintainer = "MOHAMMED (@6cto)"
 type = "add-on"
-support = "https://github.com/sirps7/Copy-Pivot-From-Active/issues
+support = "https://github.com/sirps7/Copy-Pivot-From-Active/issues"
 
 blender_version_min = "4.2.0"
 license = ["SPDX:GPL-3.0-or-later"]
