@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "copy_pivot_from_active"
+version = "1.0.1"
+name = "Copy Pivot From Active"
+tagline = "Copy pivot offset from active mesh to other selected meshes"
+maintainer = "MOHAMMED (@6cto)"
+type = "add-on"
+
+# TODO: Create a public bug tracker, then replace this placeholder and uncomment it.
+# support = "https://github.com/YOUR_USERNAME/copy_pivot_from_active/issues"
+
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Object"]
